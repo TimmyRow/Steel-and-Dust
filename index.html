@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#191b27">
+<title>Steel &amp; Dust</title>
+<link rel="icon" href="./helmet.svg?inline">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="Steel &amp; Dust: Ashvale"></canvas>
+<div id="shade"></div><div id="hurt"></div>
+<section id="vitals" aria-label="Player">
+  <div class="bars">
+    <div class="bar"><i id="health"></i><b id="hp">100 / 100</b></div>
+    <div class="bar small"><i id="energy"></i></div>
+  </div>
+  <div class="portrait"><img src="./helmet.svg" id="knight" alt="Knight"><img id="ranger" src="./ranger.svg" alt="Ranger" hidden></div>
+  <span id="armor"></span>
+</section>
+<div id="quest"><i class="diamond"></i><span id="goal"></span><b id="count"></b></div>
+<section id="bearing" aria-label="Compass">
+  <div id="scale"></div><i class="diamond" id="marker"></i>
+</section>
+<div id="tools">
+  <button id="sound" title="Mute sound" aria-label="Mute sound"></button>
+  <button id="pause" title="Pause" aria-label="Pause"></button>
+</div>
+<div id="cross"></div>
+<div id="foe" hidden><b></b><div><i></i></div></div>
+<div id="warning"></div>
+<div id="note" role="status"></div>
+<div id="slots">
+  <button title="Longsword" aria-label="Longsword" class="selected"><small>1</small><img src="./sword.svg" alt=""></button>
+  <button title="Hunting bow" aria-label="Hunting bow"><small>2</small><img src="./bow.svg" alt=""></button>
+  <button title="Sunfire" aria-label="Sunfire"><small>3</small><img src="./spell.svg" alt=""></button>
+  <button title="Six-shooter" aria-label="Six-shooter"><small>4</small><img src="./six.svg" alt=""></button>
+  <button title="Scattergun" aria-label="Scattergun"><small>5</small><img src="./scatter.svg" alt=""></button>
+  <button title="Repeater" aria-label="Repeater"><small>6</small><img src="./repeater.svg" alt=""></button>
+  <button title="Medkit" aria-label="Medkit"><small>7</small><img src="./kit.svg" alt=""><b id="quantity">2</b></button>
+</div>
+<button id="ammo" title="Reload" aria-label="Reload"><span id="gun"></span><b id="rounds"></b><i id="reload"></i><i id="fill"></i></button>
+<div id="mobile">
+  <div id="stick"><i></i></div>
+  <button id="guard" aria-label="Aim"></button><button id="attack" aria-label="Fire"></button>
+</div>
+<div id="cover"><h1>Steel &amp; Dust</h1><p id="load">Entering Ashvale...</p></div>
+<dialog id="menu">
+  <div class="ornament"><i class="diamond"></i></div><small id="chapter"></small>
+  <h1>Steel &amp; Dust</h1><p id="context"></p>
+  <div id="help">
+    <span>Move</span><b>W A S D</b><span>Look</span><b>Mouse / Arrows</b>
+    <span>Attack</span><b>Click / Space</b><span>Block / aim</span><b>Right click / F</b>
+    <span>Sprint</span><b>Shift</b><span>Reload</span><b>R</b><span>Weapons / heal</span><b>1-6 / 7</b><span>Switch loadout</span><b>Q</b>
+  </div>
+  <p id="hint"></p>
+  <button id="resume">Resume</button><button id="restart">Restart run</button>
+</dialog>
+<script type="module" src="./main.js"></script>
+</body></html>
